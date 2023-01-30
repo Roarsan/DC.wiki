@@ -80,27 +80,28 @@ Your third year project report is typical of academic formal reports.
 
 ***
 ### Project ScreenShots
+Home Page
 ![](https://github.com/Roarsan/DC/blob/master/Home%20Page%20View.png)
 
 ***
-
+Details View
 ![](https://github.com/Roarsan/DC/blob/master/details%20View.png)
 
 ***
-
+Shopping Cart View
 ![](https://github.com/Roarsan/DC/blob/master/Shopping%20Cart%20view%201.png)
 ![](https://github.com/Roarsan/DC/blob/master/Shopping%20Cart%20view2.png)
 
 ***
-
+Product View
 ![](https://github.com/Roarsan/DC/blob/master/Product%20View.png)
 
 ***
-
+Edit Product View
 ![](https://github.com/Roarsan/DC/blob/master/Edit%20View%201.png)
 
 ***
-
+Registration View
 ![](https://github.com/Roarsan/DC/blob/master/register%20view%201.png)
 ![](https://github.com/Roarsan/DC/blob/master/register%20view%202.png)
 
