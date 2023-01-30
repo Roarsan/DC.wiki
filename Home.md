@@ -16,6 +16,9 @@ Your third year project report is typical of academic formal reports.
 | Report: Team Evaluation  | Tutor  | 10  |
 | Feature Demonstration  | Tutor | 20  |
 | Feature Demonstration  | Students |  20  |
+
+***
+
 | <strong>TOTAL MARKS</strong>|     | <strong>100</strong> |
 
 ***
@@ -30,3 +33,26 @@ Your third year project report is typical of academic formal reports.
 1. A member of staff can filter product list by size, sort by price and search by name.
 1. A member of staff can Save Cutomer details in database.
 1. A member of staff can create type and categories for the shoes.
+
+***
+### Updated Use Case
+![](https://github.com/Roarsan/DC/blob/master/Updateusecase2.png)
+
+***
+### Updated ERD
+![](https://github.com/Roarsan/DC/blob/master/Updated%20ERD.png)
+
+***
+### Technology Evaluation
+![](https://github.com/Roarsan/DC/blob/master/tech%20eva%201.png)
+![](https://github.com/Roarsan/DC/blob/master/tec%20eva2.png)
+![](https://github.com/Roarsan/DC/blob/master/tec%20eva%203.png)
+
+
+***
+### Team Evaluation
+![](https://github.com/Roarsan/DC/blob/master/Team%20Eva.png)
+
+***
+### Application Evaluation
+![](https://github.com/Roarsan/DC/blob/master/App%20eva.png)
