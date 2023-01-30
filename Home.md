@@ -48,6 +48,22 @@ Your third year project report is typical of academic formal reports.
 ![](https://github.com/Roarsan/DC/blob/master/Updated%20ERD.png)
 
 ***
+
+| Test No | Proposed Test |  Expected Result | Actual Result | Comments |
+|:---:|------|------|------|------|
+| 01 | View Products | Shows available products | Displays available Products |Success|
+| 02 | Add Products to basket | Adds products to basket | Adds products |Success|
+| 03 | Summarize Order | Summarize order details | Page can't be Found |UnSuccessfull|
+| 04 | Place Order| Order Placed Sucessfully | UI missing ||UnSuccessfull|
+| 05 | Create An Account | Account Created  | Account Created |Success|
+| 07 | Edit Product | Product Edited | Product Edited |Success|
+| 08 | Upload Image | Image Uploaded | Image Uploaded |Success|
+| 09 |Filter Product | Product Filtered | Product Filtered |Success|
+| 10 | Create Categories | Category Created | Category Created |Success|
+
+
+***
+
 ### Technology Evaluation
 ![](https://github.com/Roarsan/DC/blob/master/tech%20eva%201.png)
 ![](https://github.com/Roarsan/DC/blob/master/tec%20eva2.png)
