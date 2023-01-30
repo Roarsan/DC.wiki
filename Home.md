@@ -76,3 +76,32 @@ Your third year project report is typical of academic formal reports.
 ***
 ### Application Evaluation
 ![](https://github.com/Roarsan/DC/blob/master/App%20eva.png)
+
+
+***
+### Project ScreenShots
+![](https://github.com/Roarsan/DC/blob/master/Home%20Page%20View.png)
+
+***
+
+![](https://github.com/Roarsan/DC/blob/master/details%20View.png)
+
+***
+
+![](https://github.com/Roarsan/DC/blob/master/Shopping%20Cart%20view%201.png)
+![](https://github.com/Roarsan/DC/blob/master/Shopping%20Cart%20view2.png)
+
+***
+
+![](https://github.com/Roarsan/DC/blob/master/Product%20View.png)
+
+***
+
+![](https://github.com/Roarsan/DC/blob/master/Edit%20View%201.png)
+
+***
+
+![](https://github.com/Roarsan/DC/blob/master/register%20view%201.png)
+![](https://github.com/Roarsan/DC/blob/master/register%20view%202.png)
+
+***
