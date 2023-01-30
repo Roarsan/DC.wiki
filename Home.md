@@ -26,7 +26,6 @@ Your third year project report is typical of academic formal reports.
 ![](https://github.com/Roarsan/DC/blob/master/Updated%20back.png)
 
 ***
-
 ### Updated Feature List
 1. A customer can view available Shoes and view their details.
 1. A customer can add a selected pair of shoes to the shopping basket .
@@ -48,7 +47,7 @@ Your third year project report is typical of academic formal reports.
 ![](https://github.com/Roarsan/DC/blob/master/Updated%20ERD.png)
 
 ***
-
+### Black Box Testing
 | Test No | Proposed Test |  Expected Result | Actual Result | Comments |
 |:---:|------|------|------|------|
 | 01 | View Products | Shows available products | Displays available Products |Success|
